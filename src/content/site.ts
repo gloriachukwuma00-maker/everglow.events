@@ -17,7 +17,7 @@ export const site = {
     "Everglow Events is an event planner and decorator in Lagos and Abuja. Consultation, event styling, planning and project management, decoration and coordination, from intimate proposals and birthdays to grand weddings.",
   /** Leave empty until confirmed — it's hidden while empty. */
   email: "",
-  phone: "0813 358 4561",
+  phone: "+234 813 358 4561",
   /** WhatsApp number in international format, digits only (used for wa.me links). */
   whatsapp: "2348133584561",
   location: "Lagos & Abuja, Nigeria",
